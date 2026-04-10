@@ -1,0 +1,29 @@
+.contenedor {
+  width: 500px;
+  height: 250px;
+  margin: 70px auto;
+  border: 1px dashed black;
+  padding: 10px;
+  border-radius: 10px;
+
+  /* flex */
+  /* display: flex;
+  gap: 20px; */
+
+  /* grid */
+  display: grid;
+  grid-template-columns: repeat(2, 2fn);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+div {
+  background-color: rgb(247, 207, 121);
+  border: 1px solid black;
+  margin-bottom: 4px;
+  text-align: center;
+  padding: 6px;
+  border-radius: 6px;
+}
+div:hover {
+  padding: 8px;
+}
